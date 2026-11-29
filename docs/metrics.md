@@ -449,3 +449,11 @@ Photo reels: restaurant 106 (1d, 0 interactions), hotel 115 (14h, 0). Text table
 - Only place with real human response: note (10 comments/28d) and X when the post is honest (Day68 80 views).
 - **Next test (1 thing):** A/B the same 3 staff-ask topics as text tables (11/30 restaurant, 12/1 hotel, 12/2 drugstore) vs photo versions (11/27–29). Same content, only format differs.
 - Strategy decision (A IG / B note paid article / C carpentry) still pending — Zero thinking.
+
+## 2026-11-30 snapshot (06:47)
+Gumroad (10/29–11/29): views 319, sales 1 ($0 free, old). Referrers unchanged (FB 167, m.fb 107, Direct 30, IG 10).
+note (11/3–11/30): imp 4,022 / PV 173 / スキ 59 / comments 10. **DIY #1 (下地) imp 14, PV 2, スキ 1** (first night). Day69 imp 35, PV 4, スキ 6. Day64 still best (130 imp, 29 PV).
+X: DIY post 7 views, 1 reply. Day69 post 7 views, 1 reply.
+IG (30d): views 10,497 / viewers 7,197 / followers 3 / profile visits 25 / bio taps 0 / interactions 99 (likes 22, comments 2, shares 11).
+**Photo reels final (all 3): restaurant 106, hotel 116, drugstore 120 — 0 likes/saves/shares on all.** Text tables same period: booking 157 (1 like, 2 saves), potato 119, finds 121. Text A/B versions start tonight (restaurant 11/30, hotel 12/1, drugstore 12/2).
+No Coconala, no IG DMs.
