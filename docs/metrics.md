@@ -434,3 +434,18 @@ IG (30d, 06:49): views 10,324 / viewers 7,082 / follower views 1 / non-follower 
 **First photo-background reel (restaurant, 11/27): 104 in 13h, 0 likes/saves/shares** — weaker than text tables on day 1 (booking 155, potato 119). One data point; hotel (11/28) and drugstore (11/29) photo reels still to come.
 Saves 30d: konbini 20, gyoza 20, free-vs-paid viewpoint 6, yakitori 5, train 4. Shares: gyoza 6, konbini 3.
 No Coconala / IG DM check yet (asked).
+
+## 2026-11-29 snapshot (Sun, 08:28) + weekly review
+Gumroad (10/28–11/28): views 318, sales 1 ($0 free, old). Referrers: Facebook 167, m.facebook 107, Direct 29, instagram.com 10 (1), l.facebook 3, com.pinterest 1, l.meta.ai 1.
+note (11/2–11/29, 05:38): imp 3,976 / PV 167 / スキ 56 / comments 10. Day68 スキ 3, comment 1. Day67 スキ 4, comment 1 (Kaseki).
+X: **Day68 post 80 views, 2 likes, 1 reply** (2nd best daily post after Day61 307).
+IG (30d): views 10,474 / viewers 7,179 / followers 3 / profile visits 26 / bio taps 0 / interactions 104.
+Photo reels: restaurant 106 (1d, 0 interactions), hotel 115 (14h, 0). Text tables same week: booking 156 (1 like, 2 saves), sweet potato 119, finds 121.
+
+### Weekly review (11/23–11/29)
+- Reach: 2 staff-ask/mistake text reels broke out (konbini 1,853, train 1,594); everything else 105–156.
+- Photo background did NOT beat text tables (2 of 3 so far ≈ same or lower, 0 saves vs 2).
+- Conversion still nil: profile visits ~26–28, bio taps 0, IG→Gumroad 10 views total, 0 paid.
+- Only place with real human response: note (10 comments/28d) and X when the post is honest (Day68 80 views).
+- **Next test (1 thing):** A/B the same 3 staff-ask topics as text tables (11/30 restaurant, 12/1 hotel, 12/2 drugstore) vs photo versions (11/27–29). Same content, only format differs.
+- Strategy decision (A IG / B note paid article / C carpentry) still pending — Zero thinking.
