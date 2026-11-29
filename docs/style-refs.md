@@ -74,3 +74,10 @@
 - 共通点：①数字入り大見出し ②1枚にぎっしり（20〜25項目でも可）③番号付き ④確認日・出典・「AIイメージ」の注記 ⑤「買う前にチェック」など注意枠。
 - 使わない：日米比較の年収・税率など根拠があやしい数字の投稿（政治的・誤情報リスク）。
 - **次のネタ候補**：①英語版「Tokyo attractions: when to book & when to go」（チームラボ・スカイツリー・ジブリ美術館など、予約開始日を要確認）②英語版「Tokyo Station souvenirs 20」③「Japanese English（和製英語）that confuses visitors」④東京の和菓子（どら焼き・大福）英語版。
+
+## 2026-11-29 Zero's saved posts (20 screenshots, 21:00)
+Mostly Japanese-language, one big image + music, AI-illustrated.
+- Top likes: 世界の国会議員年収 710 / 5 DAYS IN TOKYO (English, route-map itinerary) 538 / 日本の人気ドラマ26選 471 / 実は日本だけ12選 371 / 一番〇〇な国 297 / 戦争前の8つのサイン 256 / 愛してる12か国 165 / 侵攻ランキング 146 / 中国の物価 123.
+- Common pattern: big 2-line title with a question or number (「〇〇は日本より高い？安い？」「12選」「9割が知らない」), one table or grid filling the screen, every cell = icon + short label + number, date/source line at bottom, CTA 「保存して見返そう」.
+- Series accounts (omoshiro_sekai) repeat ONE template per country → recognisable.
+- Ideas for us: (1) English IG: a route-map itinerary ("5 days in Tokyo" style) and a "Japan vs [country] prices" table with a date + source line. (2) DIY series: same table/tier format in Japanese — e.g. ホームセンター道具ティア表, 下地あり/なし比較表, 壁の種類別「付けていい物」表.
