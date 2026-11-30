@@ -457,3 +457,11 @@ X: DIY post 7 views, 1 reply. Day69 post 7 views, 1 reply.
 IG (30d): views 10,497 / viewers 7,197 / followers 3 / profile visits 25 / bio taps 0 / interactions 99 (likes 22, comments 2, shares 11).
 **Photo reels final (all 3): restaurant 106, hotel 116, drugstore 120 — 0 likes/saves/shares on all.** Text tables same period: booking 157 (1 like, 2 saves), potato 119, finds 121. Text A/B versions start tonight (restaurant 11/30, hotel 12/1, drugstore 12/2).
 No Coconala, no IG DMs.
+
+## 2026-12-01 snapshot (06:52)
+Gumroad: views 319, sales 1 ($0 free, old). Unchanged.
+note (11/4–12/1): imp 4,123 / PV 183 / スキ 66 / comments 11. **Day70 imp 71, PV 9, スキ 4, comment 1** (best new-day start in a week — honest "AI side jobs = selling courses" angle). DIY #1 imp 29, PV 3, スキ 2.
+X: **Day70 post 103 views, 5 replies, 1 RT, 5 likes** (honest opinion post). Another post 343 views, 5 likes.
+IG (30d): views 10,654 / viewers 7,268 / followers 3 / profile visits 25 / bio taps 0.
+**A/B day 1 — restaurant TEXT 142 in 13h vs PHOTO 106 (final).** Both 0 likes. Text ahead by ~34%.
+No Coconala, no IG DMs.
