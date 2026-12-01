@@ -465,3 +465,11 @@ X: **Day70 post 103 views, 5 replies, 1 RT, 5 likes** (honest opinion post). Ano
 IG (30d): views 10,654 / viewers 7,268 / followers 3 / profile visits 25 / bio taps 0.
 **A/B day 1 — restaurant TEXT 142 in 13h vs PHOTO 106 (final).** Both 0 likes. Text ahead by ~34%.
 No Coconala, no IG DMs.
+
+## 2026-12-02 snapshot (06:52)
+Gumroad: views 319, sales 1 ($0 free, old). IG→Gumroad 10 views (1 free download). Unchanged.
+note (11/5–12/2): imp 4,130 / PV 183 / スキ 63 / comments 12. Day71 imp 91, PV 4, スキ 1. Day70 imp 94, PV 13, スキ 4, comments 2. DIY#1 imp 52, PV 3, スキ 2. Day69 スキ 7.
+X: Day71 post 16 views, 1 reply, 2 likes.
+IG (30d): views 10,701 / viewers 7,328 / **followers 4 (+1)** / profile visits 23 / bio taps 0.
+**A/B day 2 — hotel TEXT 148 in 13h (1 share) vs PHOTO 117 (final). Restaurant TEXT 143 vs PHOTO 106.** Text wins 2/2, ~+30%. Drugstore text tonight → decide 12/3. Decision so far: keep text tables, drop photo backgrounds.
+No Coconala, no IG DMs (asked).
