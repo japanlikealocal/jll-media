@@ -481,3 +481,11 @@ X: Day72 post 37 views, 2 replies, 2 likes.
 IG (30d): views 10,875 / viewers 7,455 / followers 4 / profile visits 23 / bio taps 0.
 **A/B final — text wins 3/3:** restaurant 143 vs 106, hotel 148 (1 share) vs 117, drugstore 137 (13h) vs 123. Decision: text tables only, photo backgrounds dropped. Manners #1 reel tonight.
 No Coconala, no IG DMs.
+
+## 2026-12-04 snapshot (06:51)
+Gumroad: views 318, sales 1 ($0 free, old). Checkout funnel: no checkout data 11/3–12/3.
+note (11/7–12/4): imp 3,974 / PV 181 / スキ 62 / comments 12. Day73 imp 42, PV 1. Day72 98/8/5. DIY#1 69/3/2.
+X: Day73 post 41 views, 2 replies, 1 like. (Older pinned-type post 364 views, 5 likes.)
+IG (30d): views 10,827 / viewers 7,429 / followers 4 / profile visits 21 / bio taps 0 / interactions 101.
+**⚠️ Manners #1 reel (12/3 18:00): only 7 views in 13h** — vs 106–157 for every other recent reel. Abnormal; possible distribution problem (audio/copyright, duplicate flag, or reach limit). Asked Zero to check the reel in-app. Manners #2 scheduled 12/4 18:00.
+No Coconala, no IG DMs.
