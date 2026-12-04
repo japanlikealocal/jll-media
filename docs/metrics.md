@@ -489,3 +489,12 @@ X: Day73 post 41 views, 2 replies, 1 like. (Older pinned-type post 364 views, 5 
 IG (30d): views 10,827 / viewers 7,429 / followers 4 / profile visits 21 / bio taps 0 / interactions 101.
 **⚠️ Manners #1 reel (12/3 18:00): only 7 views in 13h** — vs 106–157 for every other recent reel. Abnormal; possible distribution problem (audio/copyright, duplicate flag, or reach limit). Asked Zero to check the reel in-app. Manners #2 scheduled 12/4 18:00.
 No Coconala, no IG DMs.
+
+## 2026-12-05 snapshot (Sat 07:47)
+Gumroad: views 319, sales 1 ($0 free, old). No checkout data.
+note (11/8–12/5): imp 4,109 / PV 195 / スキ 64 / comments 12. Day74 imp 107, PV 2, スキ 3. Day73 95/1. Day72 103/8/6.
+X: Day74 post 40 views, 1 reply, 1 like.
+IG (30d): views 10,843 / viewers 7,432 / followers 4 / profile visits 21 / bio taps 0.
+**Manners #2 (shoes & photos, no tattoo item) 175 in 14h** = best new reel since 11/26. **Manners #1 stuck at 7** → content-specific suppression (likely "tattoos"/onsen topic), not the account. Avoid tattoo topic.
+⚠️ No reel scheduled 12/5 onward (gap). Design options for new look promised 12/4, not yet delivered.
+No Coconala, no IG DMs.
