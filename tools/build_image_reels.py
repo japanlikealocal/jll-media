@@ -33,7 +33,8 @@ JOBS=[('compare-japan-uk','Visiting Japan<br>from the UK? 🇬🇧','reels/2026-
       ('ig-ask-hotel','What staff ask you #3:<br>hotel check-in 🏨','reels/2026-11-28-ask-hotel-reel-v2.mp4','➕ Follow for #4 · 💬 Comment JAPAN'),
       ('ig-ask-drugstore','What staff ask you #4:<br>drugstores 💊','reels/2026-11-29-ask-drugstore-reel-v2.mp4','➕ Follow · 💬 Comment JAPAN'),
       ('ig-manners-1','6 manners mistakes<br>visitors make in Japan 🙇','reels/2026-12-03-manners-1-reel.mp4','➕ Follow for #2 · 💬 Comment JAPAN'),
-      ('ig-manners-2','Shoes & photos:<br>6 easy mistakes in Japan 👟','reels/2026-12-04-manners-2-reel.mp4','➕ Follow · 💬 Comment JAPAN')]
+      ('ig-manners-2','Shoes & photos:<br>6 easy mistakes in Japan 👟','reels/2026-12-04-manners-2-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
+      ('ig-manners-b','Which one did<br>you get wrong? 👀','reels/2026-12-05-manners-b-reel.mp4','➕ Follow · 💬 Comment JAPAN')]
 if sys.argv[1:]: JOBS=[j for j in JOBS if j[0] in sys.argv[1:]]  # build only the named images
 CSS=f'''@font-face{{font-family:I;src:url({F}/Inter-ExtraBold.ttf);font-weight:800}}
 *{{margin:0;padding:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:I;background:transparent}}
