@@ -498,3 +498,11 @@ IG (30d): views 10,843 / viewers 7,432 / followers 4 / profile visits 21 / bio t
 **Manners #2 (shoes & photos, no tattoo item) 175 in 14h** = best new reel since 11/26. **Manners #1 stuck at 7** → content-specific suppression (likely "tattoos"/onsen topic), not the account. Avoid tattoo topic.
 ⚠️ No reel scheduled 12/5 onward (gap). Design options for new look promised 12/4, not yet delivered.
 No Coconala, no IG DMs.
+
+## 2026-12-07 snapshot (06:51) — Zero injured 12/5 (fall), resting
+Gumroad: views 319, sales 1 ($0 free, old). Unchanged.
+note (11/10–12/7): imp 4,247 / PV 198 / スキ 63 / comments 13. Day75 imp 138, PV 2, スキ 1. Day74 181. No posts 12/6.
+X: Day75 post 22 views, 1 reply, 1 RT, 2 likes. Day74 42.
+IG (30d): views 11,050 / viewers 7,502 / **followers 5 (+1)** / profile visits 21 / bio taps 0.
+**NEW LOOK A (train ✕◯, purple) 12/6: 1,531 views in 13h, 1,108 viewers, 2 likes, 1 follow** = breakout, same level as konbini/train originals. Look B (6 mistakes, dark grid) 12/5: 136. Shoes&photos 175. Manners#1 7.
+→ ✕/◯ one-line rows with big emoji = winner. Keep rotating, but A-type often.
