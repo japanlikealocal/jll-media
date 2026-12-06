@@ -1,0 +1,30 @@
+# New-look list images (rotate styles A/C). Facts reused from tools/build_howto.py (train/konbini, checked Nov 2026).
+import pathlib,sys
+from playwright.sync_api import sync_playwright
+R=pathlib.Path(__file__).resolve().parent.parent; F=(R/'tools/fonts').as_uri()
+base=f"@font-face{{font-family:I;src:url({F}/Inter-ExtraBold.ttf);font-weight:800}}@font-face{{font-family:I;src:url({F}/Inter-Bold.ttf);font-weight:700}}*{{margin:0;padding:0;box-sizing:border-box}}body{{width:1080px;height:1350px;font-family:I,'Noto Color Emoji',sans-serif;overflow:hidden;position:relative}}"
+def A(tag,title,items,foot):
+    rows=''.join(f'<div class=r><div class=e>{e}</div><div class=x><b>✕</b>{a}</div><div class=o><b>◯</b>{b}</div></div>' for e,a,b in items)
+    return f"""<style>{base}body{{background:#F5F3FF}}.h{{background:#4C1D95;color:#fff;padding:50px 56px 40px}}.h small{{color:#FACC15;font-size:30px;font-weight:800;letter-spacing:3px}}.h h1{{font-size:92px;font-weight:800;line-height:1}}
+.r{{display:grid;grid-template-columns:120px 1fr 1fr;align-items:center;gap:14px;margin:18px 36px;background:#fff;border-radius:24px;padding:18px;box-shadow:0 4px 0 #DDD6FE}}.e{{font-size:78px;text-align:center}}
+.x,.o{{font-size:34px;font-weight:800;line-height:1.1;display:flex;gap:12px;align-items:center}}.x{{color:#B91C1C}}.o{{color:#15803D}}.x b,.o b{{font-size:48px}}
+.f{{position:absolute;bottom:30px;left:0;right:0;text-align:center;font-size:24px;font-weight:700;color:#555}}</style>
+<div class=h><small>{tag}</small><h1>{title}</h1></div>{rows}<div class=f>{foot}</div>"""
+def C(title,items,foot):
+    big=''.join(f'<div class=b><div class=e>{e}</div><div><div class=q>{a}</div><div class=a>{b}</div></div></div>' for e,a,b in items)
+    return f"""<style>{base}body{{background:#FDE047;color:#111}}h1{{font-size:100px;font-weight:800;line-height:.98;padding:60px 56px 36px}}
+.b{{display:flex;gap:26px;align-items:center;background:#fff;margin:0 40px 26px;border-radius:32px;padding:26px 30px;border:6px solid #111}}.e{{font-size:120px;line-height:1}}.q{{font-size:50px;font-weight:800;line-height:1.05}}.a{{font-size:34px;font-weight:800;color:#0F766E;margin-top:12px}}
+.f{{position:absolute;bottom:36px;left:56px;right:56px;font-size:24px;font-weight:700;color:#333}}</style>
+<h1>{title}</h1>{big}<div class=f>{foot}</div>"""
+J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
+ ('🚪','Gate won’t open','Top up at the Seisanki'),('🔢','Wrong exit','Find the yellow exit number'),('🌙','Miss the last train','Last trains ~0:00–1:00'),
+ ('🧳','Big bags at 8 a.m.','Ride after the rush'),('🚺','Women-only car','Check platform signs'),('📱','Calls on the train','Silent mode, no calls')],
+ 'Checked Nov 2026 (JR East, Tokyo Metro) · rules and times vary by line'),
+ 'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
+ ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
+ 'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
+with sync_playwright() as pw:
+    b=pw.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1350})
+    for k in (sys.argv[1:] or J):
+        f=R/f'tools/_{k}.html'; f.write_text('<!doctype html><meta charset=utf-8>'+J[k]); pg.goto(f.as_uri()); pg.wait_for_timeout(600); pg.screenshot(path=str(R/f'assets/ig-{k}.png')); f.unlink(); print('ok',k)
+    b.close()
