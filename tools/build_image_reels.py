@@ -37,7 +37,9 @@ JOBS=[('compare-japan-uk','Visiting Japan<br>from the UK? 🇬🇧','reels/2026-
       ('ig-manners-b','Which one did<br>you get wrong? 👀','reels/2026-12-05-manners-b-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
       ('ig-train-a','Tokyo trains:<br>which one did you do? 😅','reels/2026-12-06-train-a-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
       ('ig-konbini-c','Konbini:<br>could you answer these? 🤔','reels/2026-12-07-konbini-c-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
-      ('ig-resto-a','Eating out in Japan:<br>which one did you do? 😅','reels/2026-12-08-resto-a-reel.mp4','➕ Follow · 💬 Comment JAPAN')]
+      ('ig-resto-a','Eating out in Japan:<br>which one did you do? 😅','reels/2026-12-08-resto-a-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
+      ('ig-hotel-a','Hotel check-in:<br>which one did you do? 😅','reels/2026-12-09-hotel-a-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
+      ('ig-drug-a','Tax-free shopping:<br>don’t make these 😬','reels/2026-12-10-drug-a-reel.mp4','➕ Follow · 💬 Comment JAPAN')]
 if sys.argv[1:]: JOBS=[j for j in JOBS if j[0] in sys.argv[1:]]  # build only the named images
 CSS=f'''@font-face{{font-family:I;src:url({F}/Inter-ExtraBold.ttf);font-weight:800}}
 *{{margin:0;padding:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:I;background:transparent}}

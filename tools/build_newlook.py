@@ -24,6 +24,14 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🙋','Wave at the staff','Press the bell or “Sumimasen!”'),('🥢','Surprised by otōshi','Ask: “Otōshi wa ikura?”'),('⏰','Panic at “last order”','It’s last call, not closing'),
  ('🧾','Split the bill at the end','Ask first: “Betsubetsu?”'),('💴','Leave a tip','Just say “Arigato”'),('👉','Stay silent to order','Point: “Kore o onegai shimasu”')],
  'Checked Nov–Dec 2026 (JNTO, GO TOKYO, chain FAQs) · varies by shop',c1='#C2410C',bg='#FFF7ED',sh='#FED7AA'),
+ 'hotel-a':A('HOTEL CHECK-IN IN JAPAN?','Don’t do this 🏨',[
+ ('🛂','Forget your passport','Visitors must show it'),('💴','Surprised by hotel tax','Tokyo: ¥0–200 a night'),('⏰','Arrive at noon to check in','Often from 2–3 p.m.'),
+ ('🧳','Drag bags around all day','Ask: “Nimotsu, onegai shimasu”'),('🍳','Assume breakfast is free','Ask: “Chōshoku tsuki?”'),('😶','Nod when you don’t get it','“Mō ichido, yukkuri”')],
+ 'Checked Nov 2026 (MHLW, Tokyo Tax Bureau, hotel FAQs) · rules vary by hotel and city',c1='#0E7490',bg='#F0F9FF',sh='#BAE6FD'),
+ 'drug-a':A('SHOPPING TAX-FREE IN JAPAN?','Don’t do this 💊',[
+ ('🛂','Shop without your passport','Bring it for tax-free'),('🧾','Expect the discount at the till','Pay full, refund at the airport'),('🧳','Check in your bags first','Do the customs check first'),
+ ('🍫','Open it before you fly','Used items don’t qualify'),('🛍️','Take a bag without asking','“Fukuro wa irimasen”'),('💳','Assume your card works','Ask: “Kādo tsukaemasu ka?”')],
+ 'New rules since Nov 1, 2026 · checked Nov 2026 (Japan Tourism Agency, Japan Customs) · varies by shop',c1='#6D28D9',bg='#FAF5FF',sh='#DDD6FE'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}

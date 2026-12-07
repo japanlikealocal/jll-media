@@ -506,3 +506,11 @@ X: Day75 post 22 views, 1 reply, 1 RT, 2 likes. Day74 42.
 IG (30d): views 11,050 / viewers 7,502 / **followers 5 (+1)** / profile visits 21 / bio taps 0.
 **NEW LOOK A (train ✕◯, purple) 12/6: 1,531 views in 13h, 1,108 viewers, 2 likes, 1 follow** = breakout, same level as konbini/train originals. Look B (6 mistakes, dark grid) 12/5: 136. Shoes&photos 175. Manners#1 7.
 → ✕/◯ one-line rows with big emoji = winner. Keep rotating, but A-type often.
+
+## 2026-12-08 snapshot (06:55)
+Gumroad: views 318, sales 1 ($0 free, old). Unchanged.
+note (11/11–12/8): imp 4,291 / PV 203 / スキ 69 / comments 13. Day76 (fall) imp 75, PV 2, スキ 2.
+X: Day76 post 14 views, 1 reply.
+IG (30d): views 12,502 / viewers 8,568 / **followers 7 (+2)** / follower views 2.
+**Look A train (12/6): 1,554 views, 1,127 viewers, 2 likes, 2 saves, 1 follow.** Look C konbini (12/7): 134 in 13h. Look B 138.
+→ Same week, A=1,554 vs B=138 vs C=134. Look A (✕/◯ rows, big emoji) is the winner. Next: A-look on more topics (resto 12/8, hotel 12/9, drugstore 12/10), still vary colors/topics.
