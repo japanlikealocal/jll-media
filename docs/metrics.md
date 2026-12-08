@@ -514,3 +514,10 @@ X: Day76 post 14 views, 1 reply.
 IG (30d): views 12,502 / viewers 8,568 / **followers 7 (+2)** / follower views 2.
 **Look A train (12/6): 1,554 views, 1,127 viewers, 2 likes, 2 saves, 1 follow.** Look C konbini (12/7): 134 in 13h. Look B 138.
 → Same week, A=1,554 vs B=138 vs C=134. Look A (✕/◯ rows, big emoji) is the winner. Next: A-look on more topics (resto 12/8, hotel 12/9, drugstore 12/10), still vary colors/topics.
+
+## 2026-12-09 snapshot (07:27)
+Gumroad (11/8–12/8): views 313, sales 1 ($0 free, old).
+note (11/12–12/9): imp 4,287 / PV 200 / スキ 71 / comments 13. Day77 imp 63, PV 2, スキ 2.
+IG (30d): views 12,503 / followers 7 / profile visits 23 / bio taps 0.
+**Look A restaurant (12/8): 2,686 views in 13h, 3 likes = NEW ACCOUNT RECORD** (beats konbini 1,857). Look A train 1,555. Look C konbini 134, look B 138.
+→ Look A confirmed twice. Keep A on every reel, rotate colors/topics.

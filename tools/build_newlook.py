@@ -32,6 +32,14 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🛂','Shop without your passport','Bring it for tax-free'),('🧾','Expect the discount at the till','Pay full, refund at the airport'),('🧳','Check in your bags first','Do the customs check first'),
  ('🍫','Open it before you fly','Used items don’t qualify'),('🛍️','Take a bag without asking','“Fukuro wa irimasen”'),('💳','Assume your card works','Ask: “Kādo tsukaemasu ka?”')],
  'New rules since Nov 1, 2026 · checked Nov 2026 (Japan Tourism Agency, Japan Customs) · varies by shop',c1='#6D28D9',bg='#FAF5FF',sh='#DDD6FE'),
+ 'konbini-a':A('AT A JAPANESE KONBINI?','Don’t do this 🏪',[
+ ('🍱','Shake your head at “Atatamemasu ka?”','It means “heat it up?” → “Hai”'),('🛍️','Expect a free bag','Bags cost a few yen'),('🥢','Forget to ask for chopsticks','“Ohashi, onegai shimasu”'),
+ ('💳','Assume it’s cash only','Big chains take Suica & cards'),('🏧','Panic about cash','7-Eleven ATMs take many foreign cards'),('🗑️','Bring hotel trash to the bin','Store bins are for store trash')],
+ 'Checked Nov 2026 (7-Eleven, Seven Bank, METI) · varies by store',c1='#0F766E',bg='#ECFDF5',sh='#C7EADF'),
+ 'ticket-a':A('FIRST RAMEN IN JAPAN?','Don’t do this 🍜',[
+ ('🪑','Sit down and wait to order','Buy a ticket at the machine first'),('💴','Bring only big bills','Have ¥1,000 bills & coins'),('🥚','Ask staff for toppings later','Toppings are extra buttons'),
+ ('🎫','Keep the ticket in your pocket','Hand it to staff'),('🍜','Stay quiet about noodles','“Katame” = firm, “Futsuu” = regular'),('⏳','Linger after eating','Small shops turn over fast')],
+ 'Checked Nov 2026 (JNTO, shop sites) · every shop is a little different',c1='#B91C1C',bg='#FFF7ED',sh='#FECACA'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
