@@ -521,3 +521,12 @@ note (11/12–12/9): imp 4,287 / PV 200 / スキ 71 / comments 13. Day77 imp 63,
 IG (30d): views 12,503 / followers 7 / profile visits 23 / bio taps 0.
 **Look A restaurant (12/8): 2,686 views in 13h, 3 likes = NEW ACCOUNT RECORD** (beats konbini 1,857). Look A train 1,555. Look C konbini 134, look B 138.
 → Look A confirmed twice. Keep A on every reel, rotate colors/topics.
+
+## 2026-12-10 snapshot (06:54)
+Gumroad (11/9–12/9): views 313, sales 1 ($0 free, old: instagram.com 1 / US 1). No checkout data. Top referrers: Facebook 165 (m.facebook 105), Direct 28, instagram.com 10, pinterest 1.
+note (11/13–12/10): imp 4,436 / PV 198 / スキ 71 / comments 13 / followers +14 (30d). Day78 imp 86, PV 4, スキ 2. Day77 112/2/2.
+X: Day78 post 12 views, 1 reply.
+IG (30d): views 14,714 (+491%) / viewers 9,935 / followers 7 / follower views 5, non-follower 14,708. Reels 1.4万, posts 3.
+**Look A hotel (12/9): 1,624 views in 13h, 1,039 viewers, 2 saves, 1 share.** Look A resto (12/8) now 2,697 / 1,416 viewers / 8 saves. Look A train 1,555 / 1 follow. Look C konbini 134.
+→ Look A 3 for 3 (1,555 / 2,697 / 1,624). Others 130s. All-time saves: konbini 11/22 = 20.
+No Coconala, no IG DMs.
