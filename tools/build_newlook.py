@@ -40,6 +40,18 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🪑','Sit down and wait to order','Buy a ticket at the machine first'),('💴','Bring only big bills','Have ¥1,000 bills & coins'),('🥚','Ask staff for toppings later','Toppings are extra buttons'),
  ('🎫','Keep the ticket in your pocket','Hand it to staff'),('🍜','Stay quiet about noodles','“Katame” = firm, “Futsuu” = regular'),('⏳','Linger after eating','Small shops turn over fast')],
  'Checked Nov 2026 (JNTO, shop sites) · every shop is a little different',c1='#B91C1C',bg='#FFF7ED',sh='#FECACA'),
+ 'manners-a':A('NEW TO JAPANESE MANNERS?','Don’t do this 🙇',[
+ ('💴','Leave a tip','Say “Arigato gozaimashita”'),('🍚','Stick chopsticks up in rice','Rest them on the holder'),('🥢','Pass food chopstick to chopstick','Put it on a plate first'),
+ ('🗑️','Hunt for a public bin','Carry a small trash bag'),('🩴','Wear slippers on tatami','Slippers off on tatami'),('🚽','Walk out in toilet slippers','Leave them at the toilet')],
+ 'Checked Dec 2026 (JNTO) · customs, not laws · places vary',c1='#1E3A8A',bg='#EFF6FF',sh='#BFDBFE'),
+ 'book-a':A('PLANNING A TOKYO TRIP?','Don’t do this 🎟️',[
+ ('🏰','Buy Disney tickets at the gate','No tickets sold at the parks'),('🎨','Buy Ghibli Museum tickets there','On sale the 10th, 10 a.m. JST, month before'),('🌆','Wait to book Shibuya Sky','Adult tickets open 2 weeks ahead'),
+ ('⛩️','Visit Meiji Jingu at 5 p.m.','Gates close around sunset'),('🗼','Skytree at 4–7 p.m.','Go right after opening'),('🐟','Tsukiji market at 6 a.m.','Visitors: about 9 a.m.–2 p.m.')],
+ 'Checked Nov 2026 (official sites) · times change by date, check before you go',c1='#BE185D',bg='#FDF2F8',sh='#FBCFE8'),
+ 'temple-a':A('VISITING TEMPLES & SHRINES?','Don’t do this ⛩️',[
+ ('📸','Film the main hall at Meiji Jingu','No photos there, check signs'),('🙏','Photograph people praying','Ask first, or wait'),('🚁','Fly a drone','Banned at many temples & shrines'),
+ ('📷','Set up a tripod on the path','Keep paths clear'),('🍡','Snack in Fushimi Inari grounds','Eat only where allowed'),('👟','Walk into halls in shoes','Take them off when asked')],
+ 'Checked Dec 2026 (JNTO, Meiji Jingu, Kiyomizu-dera, Fushimi Inari) · rules vary',c1='#92400E',bg='#FFFBEB',sh='#FDE68A'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}

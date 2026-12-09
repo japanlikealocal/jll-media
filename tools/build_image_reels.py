@@ -41,7 +41,10 @@ JOBS=[('compare-japan-uk','Visiting Japan<br>from the UK? 🇬🇧','reels/2026-
       ('ig-hotel-a','Hotel check-in:<br>which one did you do? 😅','reels/2026-12-09-hotel-a-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
       ('ig-drug-a','Tax-free shopping:<br>don’t make these 😬','reels/2026-12-10-drug-a-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
       ('ig-konbini-a','Konbini in Japan:<br>which one did you do? 😅','reels/2026-12-11-konbini-a-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
-      ('ig-ticket-a','First ramen in Japan?<br>Don’t do this 😬','reels/2026-12-12-ticket-a-reel.mp4','➕ Follow · 💬 Comment JAPAN')]
+      ('ig-ticket-a','First ramen in Japan?<br>Don’t do this 😬','reels/2026-12-12-ticket-a-reel.mp4','➕ Follow · 💬 Comment JAPAN'),
+      ('ig-manners-a','Japan manners:<br>which one did you do? 😅','reels/2026-12-13-manners-a-reel.mp4','🎁 Free Japan guide · link in bio'),
+      ('ig-book-a','Tokyo trip?<br>Don’t do this 😬','reels/2026-12-14-book-a-reel.mp4','🎁 Free Japan guide · link in bio'),
+      ('ig-temple-a','Temples in Japan:<br>which one did you do? 😅','reels/2026-12-15-temple-a-reel.mp4','🎁 Free Japan guide · link in bio')]
 if sys.argv[1:]: JOBS=[j for j in JOBS if j[0] in sys.argv[1:]]  # build only the named images
 CSS=f'''@font-face{{font-family:I;src:url({F}/Inter-ExtraBold.ttf);font-weight:800}}
 *{{margin:0;padding:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:I;background:transparent}}
