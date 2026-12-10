@@ -530,3 +530,6 @@ IG (30d): views 14,714 (+491%) / viewers 9,935 / followers 7 / follower views 5,
 **Look A hotel (12/9): 1,624 views in 13h, 1,039 viewers, 2 saves, 1 share.** Look A resto (12/8) now 2,697 / 1,416 viewers / 8 saves. Look A train 1,555 / 1 follow. Look C konbini 134.
 → Look A 3 for 3 (1,555 / 2,697 / 1,624). Others 130s. All-time saves: konbini 11/22 = 20.
 No Coconala, no IG DMs.
+
+## 2026-12-11 snapshot (07:12) — note only so far
+note (11/14–12/11): imp 4,407 / PV 193 / スキ 70 / comments 13. Day79 imp 75, PV 2, スキ 1. Day78 118/4/2. Traffic: note.com 63.7% (123PV), no referrer 32.6% (63), notification 3, claude.ai 2.
