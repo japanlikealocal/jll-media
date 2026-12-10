@@ -533,3 +533,7 @@ No Coconala, no IG DMs.
 
 ## 2026-12-11 snapshot (07:12) — note only so far
 note (11/14–12/11): imp 4,407 / PV 193 / スキ 70 / comments 13. Day79 imp 75, PV 2, スキ 1. Day78 118/4/2. Traffic: note.com 63.7% (123PV), no referrer 32.6% (63), notification 3, claude.ai 2.
+Gumroad (11/10–12/10): views 293, sales 1 ($0 free, old). Referrers: Facebook 160 (m.facebook 91), Direct 29, instagram.com 7, pinterest 1.
+X: Day79 post 26 views, 1 reply.
+IG (30d): views 16,089 (+499%) / viewers 10,800 / followers 7 / interactions 119 (reels). Hotel A 1,636 / 1,046 viewers / 2 saves. Resto A 2,699.
+⚠️ 12/10 tax-free reel FAILED in Metricool: "audio_id is not a valid parameter" (Grey Hoodie 2171803210034623). Rescheduled to 12/16 18:00 with ILLIT audio. Never use Grey Hoodie again.
