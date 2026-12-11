@@ -537,3 +537,11 @@ Gumroad (11/10–12/10): views 293, sales 1 ($0 free, old). Referrers: Facebook 
 X: Day79 post 26 views, 1 reply.
 IG (30d): views 16,089 (+499%) / viewers 10,800 / followers 7 / interactions 119 (reels). Hotel A 1,636 / 1,046 viewers / 2 saves. Resto A 2,699.
 ⚠️ 12/10 tax-free reel FAILED in Metricool: "audio_id is not a valid parameter" (Grey Hoodie 2171803210034623). Rescheduled to 12/16 18:00 with ILLIT audio. Never use Grey Hoodie again.
+
+## 2026-12-12 snapshot (06:59)
+note (11/15–12/12): imp 4,429 / PV 191 / スキ 67 / comments 13. Day80 imp 49, PV 1, スキ 1. Day79 100/2/1.
+Gumroad (11/11–12/11): views 293, sales 1 ($0 free, old). **Checkout funnel (first ever, 12/10): free guide opened checkout 2, bought 0 (100% drop-off).** Referrers: Facebook 159, Direct 30, instagram.com 7.
+X: Day80 post 8 views, 1 reply.
+IG (30d): views 15,950 / viewers 10,741 / **followers 8 (+1)** / follower views 19 / profile visits 30 / bio taps 0 / interactions 124.
+**Look A konbini (12/11): 1,986 views in 13h, 1,119 viewers, 7 likes (account record), 6 saves.** Look A now 4/4: train 1,555, resto 2,705, hotel 1,638, konbini 1,986.
+12/11 evening: Zero re-pinned profile → resto A / konbini 11/22 / gyoza (4,125). Old train pin removed.
