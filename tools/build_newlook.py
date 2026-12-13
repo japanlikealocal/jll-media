@@ -52,6 +52,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('📸','Film the main hall at Meiji Jingu','No photos there, check signs'),('🙏','Photograph people praying','Ask first, or wait'),('🚁','Fly a drone','Banned at many temples & shrines'),
  ('📷','Set up a tripod on the path','Keep paths clear'),('🍡','Snack in Fushimi Inari grounds','Eat only where allowed'),('👟','Walk into halls in shoes','Take them off when asked')],
  'Checked Dec 2026 (JNTO, Meiji Jingu, Kiyomizu-dera, Fushimi Inari) · rules vary',c1='#92400E',bg='#FFFBEB',sh='#FDE68A'),
+ 'street-a':A('STREET FOOD IN JAPAN?','Don’t do this 🍡',[
+ ('🚶','Eat while walking in Nishiki Market','Eat at the stall you bought from'),('⛩️','Snack inside Kiyomizu-dera','No eating in the grounds'),('🗑️','Hunt for a public bin','Carry a small trash bag'),
+ ('🚯','Drop trash in Kyoto','Fines up to ¥30,000 in some areas'),('🍦','Touch shop goods with sticky hands','Wipe your hands first'),('🙅','Think it’s banned everywhere','No national ban, follow signs')],
+ 'Checked Dec 2026 (JNTO, Kyoto City, Nishiki Market, Kiyomizu-dera, Taito City) · rules vary by place',c1='#A21CAF',bg='#FDF4FF',sh='#F5D0FE'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
