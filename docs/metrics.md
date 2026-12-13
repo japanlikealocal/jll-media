@@ -560,3 +560,9 @@ IG (30d): views 16,323 / viewers 10,895 / **followers 9 (+1)** / follower views 
 - Didn't: photo post (3), ramen repeat topic (187), tax-free reel failed to post (audio error, rescheduled 12/16).
 - Bottleneck: profile visits 34 → bio link taps 0. Views are not turning into guide downloads.
 - Next 1 thing: make the bio say clearly what the free guide is (copy-paste bio for Zero), keep reels on NEW topics only.
+
+## 2026-12-14 snapshot (07:38–07:42)
+note (11/17–12/14): imp 4,419 / PV 183 / スキ 70 / comments 11. Day82 imp 26, PV 4, スキ 3. Day81 75/4/3.
+Gumroad (11/13–12/13): views 220, sales 0. Checkout opened 2 / bought 0 (12/10 only). Referrers: Facebook 116, Direct 27, instagram.com 4, pinterest 1.
+IG (30d): views 16,081 / viewers 10,759 / **followers 10 (+1)** / profile visits 32 / **bio taps 0** (bio changed 12/13 17:07, watch from here).
+**Look A manners (12/13, navy, new CTA "free guide link in bio"): 1,202 views in 14h, 721 viewers, 3 likes.** Look A now 5 of 6 over 1,000 (ramen repeat 187 = only miss). Photo post 4.
