@@ -545,3 +545,18 @@ X: Day80 post 8 views, 1 reply.
 IG (30d): views 15,950 / viewers 10,741 / **followers 8 (+1)** / follower views 19 / profile visits 30 / bio taps 0 / interactions 124.
 **Look A konbini (12/11): 1,986 views in 13h, 1,119 viewers, 7 likes (account record), 6 saves.** Look A now 4/4: train 1,555, resto 2,705, hotel 1,638, konbini 1,986.
 12/11 evening: Zero re-pinned profile → resto A / konbini 11/22 / gyoza (4,125). Old train pin removed.
+
+## 2026-12-13 snapshot (16:52–16:59, Sun) + WEEKLY REVIEW
+note (12/13 13:47): Day81 imp 66, PV 3, スキ 3. Day80 81/2/2.
+Gumroad (11/12–12/12): views 283, sales 0. Checkout funnel: free guide opened 2 / bought 0 (still from 12/10). Downloads: nothing yet. Referrers: Facebook 155, Direct 30, instagram.com 5.
+X: Day81 post 2 views, 1 reply.
+IG (30d): views 16,323 / viewers 10,895 / **followers 9 (+1)** / follower views 42 / profile visits 34 / bio taps 0 / interactions 131. Audience tab: no demographics yet (too few followers).
+- **Photo POST test (resto A image, 12/12 21:00): 3 views in 20h** vs same image as reel 2,705. → photo posts still don't reach. Reels only.
+- **Ramen ticket A reel (12/12 18:00): 187 views in 23h, 2 likes** → first look-A miss. Hypothesis: repeat topic (ticket machine reel already 11/21) — avoid repeating topics.
+- Konbini A 1,994 / 7 likes. Resto A 2,705. Hotel A 1,638. Train A 1,555.
+
+### Week 12/7–12/13 review
+- Worked: look A (✕/◯ rows) 4 of 5 reels over 1,500. Followers 5→9. Pinned top 3 reels (12/11).
+- Didn't: photo post (3), ramen repeat topic (187), tax-free reel failed to post (audio error, rescheduled 12/16).
+- Bottleneck: profile visits 34 → bio link taps 0. Views are not turning into guide downloads.
+- Next 1 thing: make the bio say clearly what the free guide is (copy-paste bio for Zero), keep reels on NEW topics only.
