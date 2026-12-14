@@ -566,3 +566,9 @@ note (11/17–12/14): imp 4,419 / PV 183 / スキ 70 / comments 11. Day82 imp 26
 Gumroad (11/13–12/13): views 220, sales 0. Checkout opened 2 / bought 0 (12/10 only). Referrers: Facebook 116, Direct 27, instagram.com 4, pinterest 1.
 IG (30d): views 16,081 / viewers 10,759 / **followers 10 (+1)** / profile visits 32 / **bio taps 0** (bio changed 12/13 17:07, watch from here).
 **Look A manners (12/13, navy, new CTA "free guide link in bio"): 1,202 views in 14h, 721 viewers, 3 likes.** Look A now 5 of 6 over 1,000 (ramen repeat 187 = only miss). Photo post 4.
+
+## 2026-12-15 snapshot (06:53–06:56)
+note (11/18–12/15): imp 4,453 / PV 187 / スキ 79 / comments 12. Day83 imp 70, PV 4, スキ 6, comment 1. Day82 57/7/6.
+Gumroad (11/14–12/14): views 116 (Facebook referrer falling: 56), sales 0. **Checkout funnel: PAID guide "JAPAN LIKE A LOCAL - First-Time Visitor Guide" opened checkout 1, bought 0 (first ever paid checkout visit).** Free guide 2/0.
+IG (30d): views 16,946 / viewers 11,158 / **followers 12 (+2)** / follower views 45 / profile visits 35 / bio taps 0.
+**Look A Tokyo booking (12/14, pink): 846 views in 13h, 1 like, 3 shares, 1 follow.** Manners A now 1,279 / 770 viewers.
