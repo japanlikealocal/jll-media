@@ -56,6 +56,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🚶','Eat while walking in Nishiki Market','Eat at the stall you bought from'),('⛩️','Snack inside Kiyomizu-dera','No eating in the grounds'),('🗑️','Hunt for a public bin','Carry a small trash bag'),
  ('🚯','Drop trash in Kyoto','Fines up to ¥30,000 in some areas'),('🍦','Touch shop goods with sticky hands','Wipe your hands first'),('🙅','Think it’s banned everywhere','No national ban, follow signs')],
  'Checked Dec 2026 (JNTO, Kyoto City, Nishiki Market, Kiyomizu-dera, Taito City) · rules vary by place',c1='#A21CAF',bg='#FDF4FF',sh='#F5D0FE'),
+ 'map-a':A('FIRST TIME IN TOKYO?','Don’t do this 🗺️',[
+ ('🐟','Go to Tsukiji for the fish market','Tsukiji = outer market, Toyosu = the market'),('🎨','Look for teamLab Planets in Tsukiji','It’s at Shin-Toyosu Station'),('🔬','Plan a Miraikan visit','Closed until Apr 23, 2027'),
+ ('🏯','Think the Palace is at Tokyo Station','It’s a short walk west'),('🚉','Treat Harajuku & Omotesando as one stop','Two stations, walk between them'),('⏱️','Think Shinjuku is far','~15 min from Tokyo Sta. (JR Chuo Rapid)')],
+ 'Checked Nov 2026 (GO TOKYO, official sites) · times are typical, check before you go',c1='#065F46',bg='#F0FDF4',sh='#BBF7D0'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
