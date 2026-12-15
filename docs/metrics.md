@@ -572,3 +572,9 @@ note (11/18–12/15): imp 4,453 / PV 187 / スキ 79 / comments 12. Day83 imp 70
 Gumroad (11/14–12/14): views 116 (Facebook referrer falling: 56), sales 0. **Checkout funnel: PAID guide "JAPAN LIKE A LOCAL - First-Time Visitor Guide" opened checkout 1, bought 0 (first ever paid checkout visit).** Free guide 2/0.
 IG (30d): views 16,946 / viewers 11,158 / **followers 12 (+2)** / follower views 45 / profile visits 35 / bio taps 0.
 **Look A Tokyo booking (12/14, pink): 846 views in 13h, 1 like, 3 shares, 1 follow.** Manners A now 1,279 / 770 viewers.
+
+## 2026-12-16 snapshot (06:07–06:09)
+note (11/19–12/16): imp 4,486 / PV 198 / スキ 82 / comments 13. Day84 imp 105, PV 5, スキ 3. Day83 90/8/6.
+Gumroad (11/15–12/15): views 34, sales 0. **Checkout funnel: free 2/0, paid First-Time Guide 1/0, NEW paid Tokyo Food Map 1/0.** Referrers: Direct 20, Facebook 6, m.facebook 5.
+IG (30d): views 17,566 / viewers 11,305 / **followers 13 (+1)** / follower views 68 / profile visits 38 / bio taps 0.
+**Look A Tokyo booking (12/14): 2,451 views, 8 shares (account record), 5 saves.** Temples A (12/15): 693 in 12h, 3 likes. Konbini A 2,007 / 8 likes.
