@@ -578,3 +578,4 @@ note (11/19–12/16): imp 4,486 / PV 198 / スキ 82 / comments 13. Day84 imp 10
 Gumroad (11/15–12/15): views 34, sales 0. **Checkout funnel: free 2/0, paid First-Time Guide 1/0, NEW paid Tokyo Food Map 1/0.** Referrers: Direct 20, Facebook 6, m.facebook 5.
 IG (30d): views 17,566 / viewers 11,305 / **followers 13 (+1)** / follower views 68 / profile visits 38 / bio taps 0.
 **Look A Tokyo booking (12/14): 2,451 views, 8 shares (account record), 5 saves.** Temples A (12/15): 693 in 12h, 3 likes. Konbini A 2,007 / 8 likes.
+**Tokyo booking A: 27 saves = ACCOUNT RECORD (prev konbini 11/22 = 20), 8 shares, 1 follow, 1,462 viewers.** → planning/booking topics get saved. Make more 'save for your trip' planning topics.
