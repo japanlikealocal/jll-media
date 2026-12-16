@@ -60,6 +60,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🐟','Go to Tsukiji for the fish market','Tsukiji = outer market, Toyosu = the market'),('🎨','Look for teamLab Planets in Tsukiji','It’s at Shin-Toyosu Station'),('🔬','Plan a Miraikan visit','Closed until Apr 23, 2027'),
  ('🏯','Think the Palace is at Tokyo Station','It’s a short walk west'),('🚉','Treat Harajuku & Omotesando as one stop','Two stations, walk between them'),('⏱️','Think Shinjuku is far','~15 min from Tokyo Sta. (JR Chuo Rapid)')],
  'Checked Nov 2026 (GO TOKYO, official sites) · times are typical, check before you go',c1='#065F46',bg='#F0FDF4',sh='#BBF7D0'),
+ 'lights-a':A('TOKYO WINTER LIGHTS?','Don’t do this ✨',[
+ ('🎄','Go to Roppongi Keyakizaka after Xmas','It ends Dec 25'),('🕓','Arrive at Keyakizaka at 4 p.m.','Lights on 5–10 p.m.'),('💴','Expect to pay to see them','Marunouchi, Hibiya, Tokyo Dome City: free'),
+ ('💎','Miss the giant Baccarat chandelier','Ebisu Garden Place, until Jan 11'),('📅','Think it all ends at Christmas','Marunouchi to Feb 14, Tokyo Dome City to Feb 28'),('🌃','Rush Hibiya before dinner','Lit 4–11 p.m.')],
+ 'Checked on official sites for the 2026–27 season · times can change, check before you go',c1='#1E293B',bg='#F8FAFC',sh='#CBD5E1'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
