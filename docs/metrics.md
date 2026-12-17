@@ -585,3 +585,9 @@ note (11/20–12/17): imp 4,592 / PV 202 / スキ 91 / comments 13. Day85 imp 13
 Gumroad (11/16–12/16): views 25, sales 0. Checkout: free 2/0, First-Time Guide 1/0, Food Map 1/0 (unchanged).
 IG (30d): views 19,050 / viewers 12,026 / followers 13 / follower views 88 / profile visits 39 / bio taps 0.
 Tax-free A (12/16 re-post): 967 in 12h. Temples A 1,652 / 6 likes. Tokyo booking 2,477.
+
+## 2026-12-18 snapshot (06:00–06:02)
+note (11/21–12/18): imp 4,667 / PV 202 / スキ 95 / comments 13. Day86 imp 74, PV 4, スキ 5. Day85 166/8/8.
+Gumroad (11/17–12/17): views 23, sales 0. Checkout unchanged (free 2/0, guide 1/0, food map 1/0).
+IG (30d): views 20,122 (first time 20k) / viewers 12,952 / followers 13 / follower views 92 / profile visits 39 / bio taps 0.
+Street food A (12/17): 185 in 12h, 0 likes → weak (Kyoto-heavy? rules topic). Tax-free 1,279. Temples 1,654.

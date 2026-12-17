@@ -64,6 +64,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🎄','Go to Roppongi Keyakizaka after Xmas','It ends Dec 25'),('🕓','Arrive at Keyakizaka at 4 p.m.','Lights on 5–10 p.m.'),('💴','Expect to pay to see them','Marunouchi, Hibiya, Tokyo Dome City: free'),
  ('💎','Miss the giant Baccarat chandelier','Ebisu Garden Place, until Jan 11'),('📅','Think it all ends at Christmas','Marunouchi to Feb 14, Tokyo Dome City to Feb 28'),('🌃','Rush Hibiya before dinner','Lit 4–11 p.m.')],
  'Checked on official sites for the 2026–27 season · times can change, check before you go',c1='#1E293B',bg='#F8FAFC',sh='#CBD5E1'),
+ 'book2-a':A('PLANNING A TOKYO TRIP? PART 2','Don’t do this 🎟️',[
+ ('🪄','Plan a quick stop at the Harry Potter tour','Allow 3–4 hours'),('🎨','Buy teamLab Borderless last minute','Sales open about 2 months ahead'),('🛕','Visit Senso-ji’s main hall at night','Hall closes 5 p.m. (Oct–Mar)'),
+ ('🏰','Assume both Disney parks close together','Check your park’s hours'),('🌆','Sold out online? Try the Shibuya Sky counter','Sold out online = sold out there'),('🗼','Walk up for Tokyo Tower Top Deck','Book the tour ahead')],
+ 'Checked Nov 2026 (official sites) · times change by date, check before you go',c1='#3730A3',bg='#EEF2FF',sh='#C7D2FE'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
