@@ -591,3 +591,10 @@ note (11/21–12/18): imp 4,667 / PV 202 / スキ 95 / comments 13. Day86 imp 74
 Gumroad (11/17–12/17): views 23, sales 0. Checkout unchanged (free 2/0, guide 1/0, food map 1/0).
 IG (30d): views 20,122 (first time 20k) / viewers 12,952 / followers 13 / follower views 92 / profile visits 39 / bio taps 0.
 Street food A (12/17): 185 in 12h, 0 likes → weak (Kyoto-heavy? rules topic). Tax-free 1,279. Temples 1,654.
+
+## 2026-12-19 snapshot (06:46–06:48)
+note (11/22–12/19): imp 4,702 / PV 197 / スキ 96. Day87 imp 53, PV 1. Day86 93/5/6.
+Gumroad (11/18–12/18): views 25, sales 0. Checkout unchanged.
+IG (30d): views 19,961 / viewers 12,848 / **followers 14 (+1)** / follower views 95 / profile visits 39 / bio taps 0.
+**Look A Tokyo map (12/18, green, "First time in Tokyo?"): 4,763 views in 13h = ACCOUNT RECORD (prev resto 2,712). 4 likes, 1 repost, 1 share.** First IG DM from a real traveler (Jenny, US/Cambodia, visiting Feb 15) on 12/16.
+→ "First time in Tokyo" + helpful ◯ answers wins. Street food (rules, Kyoto) 205.
