@@ -68,6 +68,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🪄','Plan a quick stop at the Harry Potter tour','Allow 3–4 hours'),('🎨','Buy teamLab Borderless last minute','Sales open about 2 months ahead'),('🛕','Visit Senso-ji’s main hall at night','Hall closes 5 p.m. (Oct–Mar)'),
  ('🏰','Assume both Disney parks close together','Check your park’s hours'),('🌆','Sold out online? Try the Shibuya Sky counter','Sold out online = sold out there'),('🗼','Walk up for Tokyo Tower Top Deck','Book the tour ahead')],
  'Checked Nov 2026 (official sites) · times change by date, check before you go',c1='#3730A3',bg='#EEF2FF',sh='#C7D2FE'),
+ 'map2-a':A('FIRST TIME IN TOKYO? PART 2','Don’t do this 🚃',[
+ ('🎮','Think Akihabara is far','~5 min from Tokyo Sta. (JR Yamanote)'),('🐼','Plan a long trip to Ueno','~10 min from Tokyo Sta.'),('⛩️','Take a taxi to Asakusa','~20 min: JR to Kanda + Ginza Line'),
+ ('🛍️','Think Ginza is far','~3 min on the Marunouchi Line'),('🚸','Expect Shibuya next door','~25 min on the JR Yamanote'),('🌉','Think Odaiba is in central Tokyo','~30 min, change at Shimbashi')],
+ 'Checked Nov 2026 (GO TOKYO) · times are typical, not counting walking',c1='#0F766E',bg='#F0FDFA',sh='#99F6E4'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
