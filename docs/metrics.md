@@ -599,3 +599,13 @@ IG (30d): views 19,961 / viewers 12,848 / **followers 14 (+1)** / follower views
 **Look A Tokyo map (12/18, green, "First time in Tokyo?"): 4,763 views in 13h = ACCOUNT RECORD (prev resto 2,712). 4 likes, 1 repost, 1 share.** First IG DM from a real traveler (Jenny, US/Cambodia, visiting Feb 15) on 12/16.
 → "First time in Tokyo" + helpful ◯ answers wins. Street food (rules, Kyoto) 205.
 Map A saves 22 in 13h (#2 all-time), followers from it 2.
+
+## 2026-12-20 snapshot (08:36–08:38, Sun) + WEEKLY REVIEW
+note (11/23–12/20): imp 4,817 / PV 193 / スキ 97. Day88 imp 62, スキ 1. Day87 81.
+Gumroad (11/19–12/19): views 24, sales 0. Checkout unchanged (free 2/0, guide 1/0, map 1/0). Referrers incl. l.instagram.com 2.
+IG (30d): **views 27,813 (record)** / viewers 16,875 / **followers 17 (+3)** / follower views 113 / profile visits 43 / **bio link taps 1 (FIRST EVER)**.
+**Map A (12/18): 11,000 views in ~1.5 days = ACCOUNT RECORD by far, 8 likes, 2 reposts, 22+ saves.** Winter lights (12/19): 1,689 in 15h, 6 shares.
+### Week 12/14–12/20 review
+- Worked: "First time in Tokyo" + helpful ◯ = 11k. Planning topics (booking 2,491 / 27 saves, lights 6 shares). Followers 13→17. First bio tap. First real traveler DM (Jenny).
+- Didn't: street food rules (210). Gumroad still 0.
+- Next 1 thing: keep "First time in Tokyo" series (parts 2,3), and make the free guide match it (Tokyo first-timer map).
