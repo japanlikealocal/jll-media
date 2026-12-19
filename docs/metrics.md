@@ -609,3 +609,4 @@ IG (30d): **views 27,813 (record)** / viewers 16,875 / **followers 17 (+3)** / f
 - Worked: "First time in Tokyo" + helpful ◯ = 11k. Planning topics (booking 2,491 / 27 saves, lights 6 shares). Followers 13→17. First bio tap. First real traveler DM (Jenny).
 - Didn't: street food rules (210). Gumroad still 0.
 - Next 1 thing: keep "First time in Tokyo" series (parts 2,3), and make the free guide match it (Tokyo first-timer map).
+Map A update: saves 37 = ACCOUNT RECORD (prev 27), 5,938 viewers, 3 follows.
