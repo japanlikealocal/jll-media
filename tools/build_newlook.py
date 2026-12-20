@@ -76,6 +76,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🏮','Only see Shibuya & Shinjuku','Old-town Yanaka: ~12 min to Nippori'),('🌸','Skip the quiet side','Nakameguro: riverside cafés'),('👕','Shop only at big malls','Shimokitazawa: vintage & records'),
  ('🌳','Skip parks','Kichijoji: Inokashira Park, 5 min walk'),('🐟','Think the aquarium is far','Ikebukuro: ~17 min on the Marunouchi Line'),('🛍️','Skip anime shopping','Ikebukuro & Akihabara')],
  'Checked Nov 2026 (GO TOKYO, official sites) · times from Tokyo Sta. are typical',c1='#9A3412',bg='#FFF7ED',sh='#FED7AA'),
+ 'osaka-a':A('GOING TOKYO → OSAKA?','Don’t expect the same food 🍜',[
+ ('🦝','Order tanuki soba in Osaka for tempura bits','Osaka: fried tofu. Tokyo: tempura bits'),('🥣','Expect the same noodle broth','Tokyo: darker soy. Osaka: paler kombu dashi'),('🍳','Expect the same tamagoyaki','Tokyo: sweeter. Osaka: savory dashi'),
+ ('🍛','Expect the same curry meat','East: often pork. Kansai: often beef'),('🐟','Expect the same eel','Tokyo: steamed, then grilled. Osaka: grilled'),('🍣','Look for the same inari shape','Tokyo: oblong. Osaka: triangle')],
+ 'Regional traditions, not strict rules · styles vary by shop · sources: MAFF, food makers',c1='#B45309',bg='#FFFBEB',sh='#FDE68A'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}

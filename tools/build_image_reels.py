@@ -50,7 +50,8 @@ JOBS=[('compare-japan-uk','Visiting Japan<br>from the UK? 🇬🇧','reels/2026-
       ('ig-lights-a','Tokyo winter lights:<br>save this before you go ✨','reels/2026-12-19-lights-a-reel.mp4','🎁 Free Japan guide · link in bio'),
       ('ig-book2-a','Tokyo trip, part 2:<br>save this before you book 🎟️','reels/2026-12-20-book2-a-reel.mp4','🎁 Free Japan guide · link in bio'),
       ('ig-map2-a','First time in Tokyo?<br>Part 2: save this 🚃','reels/2026-12-21-map2-a-reel.mp4','🎁 Free Japan guide · link in bio'),
-      ('ig-map3-a','First time in Tokyo?<br>Part 3: beyond Shibuya 🗺️','reels/2026-12-22-map3-a-reel.mp4','🎁 Free Japan guide · link in bio')]
+      ('ig-map3-a','First time in Tokyo?<br>Part 3: beyond Shibuya 🗺️','reels/2026-12-22-map3-a-reel.mp4','🎁 Free Japan guide · link in bio'),
+      ('ig-osaka-a','Tokyo → Osaka?<br>Same name, different food 😮','reels/2026-12-23-osaka-a-reel.mp4','🎁 Free Japan guide · link in bio')]
 if sys.argv[1:]: JOBS=[j for j in JOBS if j[0] in sys.argv[1:]]  # build only the named images
 CSS=f'''@font-face{{font-family:I;src:url({F}/Inter-ExtraBold.ttf);font-weight:800}}
 *{{margin:0;padding:0;box-sizing:border-box}}body{{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:I;background:transparent}}
