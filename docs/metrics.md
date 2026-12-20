@@ -610,3 +610,9 @@ IG (30d): **views 27,813 (record)** / viewers 16,875 / **followers 17 (+3)** / f
 - Didn't: street food rules (210). Gumroad still 0.
 - Next 1 thing: keep "First time in Tokyo" series (parts 2,3), and make the free guide match it (Tokyo first-timer map).
 Map A update: saves 37 = ACCOUNT RECORD (prev 27), 5,938 viewers, 3 follows.
+
+## 2026-12-21 snapshot (07:02–07:06)
+note (11/24–12/21): imp 4,855 / PV 198 / **スキ 101 (first time over 100)** / comments 13. Day89 imp 61, PV 3, スキ 3.
+Gumroad (11/20–12/20): views 23, sales 0. Checkout: free (now "First Time in Tokyo") 2/0, guide 1/0, food map 1/0. Downloads: nothing yet. US 15, JP 6.
+IG (30d): **views 30,806 (record)** / viewers 18,454 / **followers 18 (+1)** / follower views 139 / profile visits 51 / **bio taps 2**.
+Booking part 2 (12/20): 1,644 in 13h, 4 likes, 5 saves. Winter lights 1,852 / 7 shares. Map A 11k / 37 saves / 3 follows.
