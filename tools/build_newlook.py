@@ -80,6 +80,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🦝','Order tanuki soba in Osaka for tempura bits','Osaka: fried tofu. Tokyo: tempura bits'),('🥣','Expect the same noodle broth','Tokyo: darker soy. Osaka: paler kombu dashi'),('🍳','Expect the same tamagoyaki','Tokyo: sweeter. Osaka: savory dashi'),
  ('🍛','Expect the same curry meat','East: often pork. Kansai: often beef'),('🐟','Expect the same eel','Tokyo: steamed, then grilled. Osaka: grilled'),('🍣','Look for the same inari shape','Tokyo: oblong. Osaka: triangle')],
  'Regional traditions, not strict rules · styles vary by shop · sources: MAFF, food makers',c1='#B45309',bg='#FFFBEB',sh='#FDE68A'),
+ 'views-a':A('FIRST TIME IN TOKYO? PART 4','Don’t pay for every view 🌃',[
+ ('🏛️','Pay for every city view','Tokyo Gov’t Bldg 45F, Shinjuku: free'),('🚄','Skip Shiodome','Caretta 46F Sky View: free, open late'),('🍺','Think Ebisu is just bars','Yebisu Garden Place 38F: free view'),
+ ('🚉','Rush past Tokyo Station','KITTE 6F garden: free station view'),('🛍️','Only shop in Ginza','GINZA SIX rooftop: free garden'),('✈️','Get bored at Haneda','T1/T2 observation decks: free')],
+ 'Checked on official sites (Oct 2026) · hours vary, decks may close · check before you go',c1='#0F766E',bg='#F0FDFA',sh='#99F6E4'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}

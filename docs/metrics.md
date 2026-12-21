@@ -616,3 +616,10 @@ note (11/24–12/21): imp 4,855 / PV 198 / **スキ 101 (first time over 100)** 
 Gumroad (11/20–12/20): views 23, sales 0. Checkout: free (now "First Time in Tokyo") 2/0, guide 1/0, food map 1/0. Downloads: nothing yet. US 15, JP 6.
 IG (30d): **views 30,806 (record)** / viewers 18,454 / **followers 18 (+1)** / follower views 139 / profile visits 51 / **bio taps 2**.
 Booking part 2 (12/20): 1,644 in 13h, 4 likes, 5 saves. Winter lights 1,852 / 7 shares. Map A 11k / 37 saves / 3 follows.
+
+## 2026-12-22 snapshot
+- note（28日）：imp 4,866 / PV 186 / スキ 101 / コメント 12。90日目 imp 40・PV 5・スキ 3（公開1日目）
+- Gumroad（30日）：views 23 / sales 0。チェックアウト：無料 2（購入0）・有料 1・フードマップ 1。参照元：直接 15・Facebook系 4・l.instagram.com 2・gumroad 2。国：米15・日6・伊1・瑞1
+- IG（30日）：閲覧 32,362（記録）/ 閲覧者 19,581 / フォロワー 19（+1）/ フォロワー閲覧 142 / プロフィール 55 / リンクタップ 2 / リールのインタラクション 259
+- リール：First time Part 2（地図・移動時間）13時間で 2,614 閲覧・保存18・シェア7・フォロー2 ／ Map A 1.1万・保存37・フォロー3 ／ 予約part2 1,656・保存5 ／ イルミ 1,867・シェア7 ／ 屋台 220
+- 気づき：「First time in Tokyo」地図シリーズが連続で当たり。Part 2は初日から保存・シェアとも上位
