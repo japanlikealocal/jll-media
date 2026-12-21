@@ -228,4 +228,5 @@
   - 有料向けピンを追加：10/29・10/30・10/31 20:00（温泉5ステップ・トイレのボタン・タクシーと荷物）。画像に値段は入れていない。
   - 無料展望リールはゼロが誤って削除 → 10/29 18:00 Metricoolで再投稿予約（曲なし）。
 - **コメント→DM作戦（10/25開始）**：侍×柴犬のキャプション最後に「💬 Comment JAPAN and I'll DM you my free 1-page Japan Quick Start!」。コメントが来たらゼロが手動でDM（文面は下）。まず手動（10/25 ゼロ了承）。1件でも来たらManyChatの設定を1操作ずつ案内する。
-  DM文面：Hi! Thanks for your comment 😊 Here's your free 1-page Japan Quick Start: https://zeroailog.gumroad.com/l/japan-quick-start  Have a great trip to Japan! 🇯🇵
+  DM文面：Hi! Thanks for your comment 😊 Here's your free 1-page Japan Quick Start: https://zeroailog.gumroad.com/l/japan-quick-start  Have a great trip to Japan! 🇯🇵- ★Kling（12/21確認）：無料は「毎月の無料クレジット66」が月1回だけ（10/3・11/13・12/20、前の分が切れた後にアプリを開くと付与）。今16、期限1/20。5秒動画1本50。ゼロ判断「正月休みにやろう」→年末年始に動画2本目（最初の一発、画像1=/tmp/kv/last-frame.jpg相当）。その時に330=800円の単発購入か月額かを決める（購入はゼロが押す）。
+
