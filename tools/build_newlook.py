@@ -84,6 +84,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🏛️','Pay for every city view','Tokyo Gov’t Bldg 45F, Shinjuku: free'),('🚄','Skip Shiodome','Caretta 46F Sky View: free, open late'),('🍺','Think Ebisu is just bars','Yebisu Garden Place 38F: free view'),
  ('🚉','Rush past Tokyo Station','KITTE 6F garden: free station view'),('🛍️','Only shop in Ginza','GINZA SIX rooftop: free garden'),('✈️','Get bored at Haneda','T1/T2 observation decks: free')],
  'Checked on official sites (Oct 2026) · hours vary, decks may close · check before you go',c1='#0F766E',bg='#F0FDFA',sh='#99F6E4'),
+ 'areas-a':A('FIRST TIME IN TOKYO? PART 5','Know what each area is for 🧭',[
+ ('⛩️','Look for old Tokyo in Shibuya','Asakusa: Senso-ji & old shopping streets'),('🏛️','Skip Ueno','Ueno: museums, a big park & Ameyoko'),('🎮','Hunt for anime shops at random','Akihabara: anime, manga & games'),
+ ('🌳','Think Shinjuku is only nightlife','Shinjuku Gyoen: a huge garden too'),('🌲','Only shop in Harajuku','Meiji Jingu: forest shrine by the station'),('🎭','Think Ginza is only shopping','Ginza: Kabuki-za theatre too')],
+ 'Checked Nov 2026 (GO TOKYO, official sites) · hours vary · check before you go',c1='#1D4ED8',bg='#EFF6FF',sh='#BFDBFE'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
