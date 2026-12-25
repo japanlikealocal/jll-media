@@ -92,6 +92,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🐟','Mix up Tsukiji and Toyosu','Tsukiji: outer market food. Toyosu: wholesale market'),('🎨','Get off at Toyosu for teamLab','teamLab Planets: Shin-Toyosu Station'),('📅','Visit Toyosu Market on Sunday','Visitor areas close Sun, holidays & market days off'),
  ('🔬','Plan a day at Miraikan','Closed until Apr 22, 2027'),('🚉','Think Harajuku = Omotesando Station','Two different stations'),('🏯','Exit Tokyo Station on any side','Palace side: Marunouchi exits')],
  'Checked Nov 2026 (GO TOKYO, Tokyo market, official sites) · check before you go',c1='#7C3AED',bg='#F5F3FF',sh='#DDD6FE'),
+ 'hours-a':A('FIRST TIME IN TOKYO? PART 7','Don’t show up at the wrong time ⏰',[
+ ('⛩️','Visit Senso-ji’s hall at night','Hall 6:30–17:00 (Oct–Mar), lit up after dark'),('🌲','Go to Meiji Jingu after dark','Gates close around sunset'),('🐟','Go to Tsukiji Outer Market at 3 p.m.','Go 9:00–14:00, many shops close after'),
+ ('🗼','Think Tokyo Tower closes early','Main Deck open until 23:00'),('🎨','Plan Ghibli Museum on a Tuesday','Usually closed Tue, book ahead'),('🎍','Expect normal hours at New Year','Many places change hours, check first')],
+ 'Checked Nov 2026 (official sites) · hours vary by month · check before you go',c1='#9D174D',bg='#FDF2F8',sh='#FBCFE8'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
