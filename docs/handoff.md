@@ -228,7 +228,8 @@
   - 有料向けピンを追加：10/29・10/30・10/31 20:00（温泉5ステップ・トイレのボタン・タクシーと荷物）。画像に値段は入れていない。
   - 無料展望リールはゼロが誤って削除 → 10/29 18:00 Metricoolで再投稿予約（曲なし）。
 - **コメント→DM作戦（10/25開始）**：侍×柴犬のキャプション最後に「💬 Comment JAPAN and I'll DM you my free 1-page Japan Quick Start!」。コメントが来たらゼロが手動でDM（文面は下）。まず手動（10/25 ゼロ了承）。1件でも来たらManyChatの設定を1操作ずつ案内する。
-  DM文面：Hi! Thanks for your comment 😊 Here's your free 1-page Japan Quick Start: https://zeroailog.gumroad.com/l/japan-quick-start  Have a great trip to Japan! 🇯🇵- ★12/24 ゼロ依頼「毎回最新の投稿にクロードがコメントでピン留めして」→ 予約リールには必ず firstCommentText「💬 Want my free Tokyo cheat sheet? Comment JAPAN and I'll DM it to you!」を入れる（Metricoolが公開時に自動コメント）。ピン留めはAPIでできないので自動コメントのみ（コメントが少ないうちは一番上に出る）。12/24〜26は設定済み。
+  DM文面：Hi! Thanks for your comment 😊 Here's your free 1-page Japan Quick Start: https://zeroailog.gumroad.com/l/japan-quick-start  Have a great trip to Japan! 🇯🇵- ★12/26 ManyChat自動DM4本すべて「First time in Tokyo」に付け替え完了（Part 2・4・5・6）。無料枠4つ満杯。次に新リールへ付けるときは一番反応が少ないものと入れ替える。
+- ★12/24 ゼロ依頼「毎回最新の投稿にクロードがコメントでピン留めして」→ 予約リールには必ず firstCommentText「💬 Want my free Tokyo cheat sheet? Comment JAPAN and I'll DM it to you!」を入れる（Metricoolが公開時に自動コメント）。ピン留めはAPIでできないので自動コメントのみ（コメントが少ないうちは一番上に出る）。12/24〜26は設定済み。
 - ★12/24 作戦会議A：ManyChat自動DM①を電車リール→「First time in Tokyo Part 2」に付け替え済み（キーワードJAPAN）。12/24〜26の予約リール3本のキャプションを「💬 Comment JAPAN and I'll DM you my free Tokyo cheat sheet」に変更済み。公開後にManyChat②〜④を順に付け替える（古い：コンビニ・餃子・食券機）。今後の新リールもこのCTAで作る。
 - ★12/27（日）の週の振り返りで決めること：IG 3.5万閲覧→プロフィール63→リンクタップ2→無料ガイド受取0。ゼロ「売上に比例しない、方向性あってる？」→ リール→リンク→受け取りの「道」の直し方を1つに絞る。
 - ★パスポート：ゼロは12/28（月）に立川パスポートセンターへ受け取りに行く予定（受取 月〜水9–19時、年末年始休み12/29〜1/3）。持ち物：マイナポータルの受付票QR・今のパスポート（あれば）・8,900円。
