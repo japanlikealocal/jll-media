@@ -100,6 +100,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🎨','Think Roppongi is only nightlife','Big art museums too: ~26 min from Tokyo Sta.'),('🌊','Skip the bay side','Odaiba: waterfront walks & bay views'),('🚝','Take the wrong train to Odaiba','Change at Shimbashi to the Yurikamome'),
  ('🐠','Skip Ikebukuro','Anime shops & Sunshine Aquarium'),('🚇','Take the slow way to Ikebukuro','~17 min on the Marunouchi Line'),('🔬','Plan a day at Miraikan','Closed until Apr 22, 2027')],
  'Checked Nov 2026 (GO TOKYO, official sites) · times are typical · check before you go',c1='#0369A1',bg='#F0F9FF',sh='#BAE6FD'),
+ 'ic-a':A('FIRST TIME IN TOKYO? PART 9','Don’t buy a paper ticket every ride 🚃',[
+ ('🎫','Buy a paper ticket every ride','Get an IC card: Suica or PASMO'),('✈️','Look for Welcome Suica at the airport','TOURIST PASMO: sold near the airports'),('📱','Think only Japanese phones work','Welcome Suica Mobile app for iPhone'),
+ ('🚧','Panic when the gate closes','Low balance: use the fare adjustment machine'),('💴','Top up by card at the fare machine','Fare adjustment machines: cash only'),('🏪','Use the card only for trains','Pay at konbini like 7-Eleven too')],
+ 'Checked Nov 2026 (JR East, PASMO, 7-Eleven) · rules can change · check official sites',c1='#15803D',bg='#F0FDF4',sh='#BBF7D0'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
