@@ -96,6 +96,10 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('⛩️','Visit Senso-ji’s hall at night','Hall 6:30–17:00 (Oct–Mar), lit up after dark'),('🌲','Go to Meiji Jingu after dark','Gates close around sunset'),('🐟','Go to Tsukiji Outer Market at 3 p.m.','Go 9:00–14:00, many shops close after'),
  ('🗼','Think Tokyo Tower closes early','Main Deck open until 23:00'),('🎨','Plan Ghibli Museum on a Tuesday','Usually closed Tue, book ahead'),('🎍','Expect normal hours at New Year','Many places change hours, check first')],
  'Checked Nov 2026 (official sites) · hours vary by month · check before you go',c1='#9D174D',bg='#FDF2F8',sh='#FBCFE8'),
+ 'more-a':A('FIRST TIME IN TOKYO? PART 8','Don’t skip these areas 🗺️',[
+ ('🎨','Think Roppongi is only nightlife','Big art museums too: ~26 min from Tokyo Sta.'),('🌊','Skip the bay side','Odaiba: waterfront walks & bay views'),('🚝','Take the wrong train to Odaiba','Change at Shimbashi to the Yurikamome'),
+ ('🐠','Skip Ikebukuro','Anime shops & Sunshine Aquarium'),('🚇','Take the slow way to Ikebukuro','~17 min on the Marunouchi Line'),('🔬','Plan a day at Miraikan','Closed until Apr 22, 2027')],
+ 'Checked Nov 2026 (GO TOKYO, official sites) · times are typical · check before you go',c1='#0369A1',bg='#F0F9FF',sh='#BAE6FD'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
