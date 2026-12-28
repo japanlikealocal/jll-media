@@ -104,6 +104,18 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🎫','Buy a paper ticket every ride','Get an IC card: Suica or PASMO'),('✈️','Look for Welcome Suica at the airport','TOURIST PASMO: sold near the airports'),('📱','Think only Japanese phones work','Welcome Suica Mobile app for iPhone'),
  ('🚧','Panic when the gate closes','Low balance: use the fare adjustment machine'),('💴','Top up by card at the fare machine','Fare adjustment machines: cash only'),('🏪','Use the card only for trains','Pay at konbini like 7-Eleven too')],
  'Checked Nov 2026 (JR East, PASMO, 7-Eleven) · rules can change · check official sites',c1='#15803D',bg='#F0FDF4',sh='#BBF7D0'),
+ 'airport-a':A('FIRST TIME IN TOKYO? PART 10','Don’t take a taxi from Narita 🚕',[
+ ('🚕','Take a taxi from Narita','Fixed-fare taxi: ~¥20,000+ & tolls'),('🚆','Ride N’EX to get to Ueno','Skyliner: Ueno in ~41 min'),('🏙️','Ride Skyliner to Shinjuku','N’EX: direct to Shibuya & Shinjuku'),
+ ('✈️','Think Haneda is far too','Keikyu: ~15–20 min to Shinagawa'),('🎫','Tap Suica and just sit down','Skyliner & N’EX: buy a seat ticket'),('🌙','Land late and hope','Check the last train before you fly')],
+ 'Checked Dec 2026 (Keisei, JR East, Narita Airport) · fares & times change · check official sites',c1='#0E7490',bg='#ECFEFF',sh='#A5F3FC'),
+ 'day-a':A('FIRST TIME IN TOKYO? PART 11','Don’t stay in Tokyo every day 🚄',[
+ ('♨️','Think Hakone needs a Shinkansen','Romancecar: ~85 min from Shinjuku'),('🗻','Think Mt. Fuji is too far','Bus: ~2 hrs Shinjuku → Kawaguchiko'),('⛩️','Skip Kamakura','~1 hr from Tokyo Sta. (JR)'),
+ ('🌉','Think Yokohama is a big trip','~30 min from Tokyo Sta.'),('🏯','Skip Nikko','~2 hrs from Asakusa (Tobu)'),('🍠','Miss “Little Edo” Kawagoe','~30 min from Ikebukuro (Tobu)')],
+ 'Checked Dec 2026 (Odakyu, official sites) · fastest typical times · check timetables',c1='#4D7C0F',bg='#F7FEE7',sh='#D9F99D'),
+ 'bags-a':A('FIRST TIME IN TOKYO? PART 12','Don’t drag your bags 🧳',[
+ ('🚇','Board at 8 am with a big suitcase','Rush ~7:30–9:30: avoid it'),('🚄','Bring a 160cm+ bag on the Shinkansen','Tokaido line: reserve bag space'),('💴','Skip the booking and hope','No booking: ¥1,000 fee'),
+ ('📏','Guess your bag size','Add height + width + depth'),('🔐','Carry bags while sightseeing','Coin lockers at big stations'),('🏨','Drag bags hotel to hotel','Send them ahead (takkyubin)')],
+ 'Checked Dec 2026 (JR Central, JR West) · rules can change · check official sites',c1='#1E3A8A',bg='#EFF6FF',sh='#BFDBFE'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}
