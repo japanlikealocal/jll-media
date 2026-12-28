@@ -231,7 +231,7 @@
   DM文面：Hi! Thanks for your comment 😊 Here's your free 1-page Japan Quick Start: https://zeroailog.gumroad.com/l/japan-quick-start  Have a great trip to Japan! 🇯🇵- ★12/29（火）にやる（ゼロ決定）：Payoneerにパスポートで本人確認を出し直す → 通ったらEtsy Paymentsに再登録して休暇モード解除。
 - ★12/28 Jenny（mellow_one、2/15来日・東京4京都2大阪2・好み=食べ物/お寺/中古ブランドバッグ）にフードマップを無料プレゼント（ゼロ決定）。Gumroad割引コードJENNY＝フードマップ100%オフ・10回まで。返信に温泉（タトゥー→貸切風呂/客室露天を案内、店名は出さない）とマナーのコツ。noteコメント（すの一さん）のヒント：移動ガイドとフードマップを「駅（改札の右左）」でつなげる→正月の商品改善案。
 - ★12/27 作戦C開始（ゼロ「それ試そう」）：有料版「First Time in Tokyo – The Complete Map Guide (2026–27)」下書き products/first-time-in-tokyo-complete-2026.pdf（9ページ、tools/build_complete_tokyo.py）。中身＝移動時間15エリア・エリア別・間違えやすい・予約・営業時間・無料展望・日帰りプラン4つ・チェックリスト。値段＝5ドル（ゼロ決定12/27）。表紙 assets/gumroad-cover-complete-tokyo.png（1280×720）・サムネ assets/gumroad-thumb-complete-tokyo.png（600×600）。12/27 21:43 Gumroadで公開済み：https://zeroailog.gumroad.com/l/first-time-tokyo-complete （$5）。次：リール・ピン・無料ガイド2ページ目・プロフィールからこの商品へ誘導する。
-- ★12/26 ManyChat自動DM4本すべて「First time in Tokyo」に付け替え完了（Part 2・4・5・6）。無料枠4つ満杯。次に新リールへ付けるときは一番反応が少ないものと入れ替える。
+- ★12/26 ManyChat自動DM4本すべて「First time in Tokyo」に付け替え完了（Part 2・4・5・6）→12/28 Part 4→Part 8に付け替え（今はPart 2・5・6・8）。無料枠4つ満杯。次に新リールへ付けるときは一番反応が少ないものと入れ替える。
 - ★12/24 ゼロ依頼「毎回最新の投稿にクロードがコメントでピン留めして」→ 予約リールには必ず firstCommentText「💬 Want my free Tokyo cheat sheet? Comment JAPAN and I'll DM it to you!」を入れる（Metricoolが公開時に自動コメント）。ピン留めはAPIでできないので自動コメントのみ（コメントが少ないうちは一番上に出る）。12/24〜26は設定済み。
 - ★12/24 作戦会議A：ManyChat自動DM①を電車リール→「First time in Tokyo Part 2」に付け替え済み（キーワードJAPAN）。12/24〜26の予約リール3本のキャプションを「💬 Comment JAPAN and I'll DM you my free Tokyo cheat sheet」に変更済み。公開後にManyChat②〜④を順に付け替える（古い：コンビニ・餃子・食券機）。今後の新リールもこのCTAで作る。
 - ★12/27（日）の週の振り返りで決めること：IG 3.5万閲覧→プロフィール63→リンクタップ2→無料ガイド受取0。ゼロ「売上に比例しない、方向性あってる？」→ リール→リンク→受け取りの「道」の直し方を1つに絞る。
