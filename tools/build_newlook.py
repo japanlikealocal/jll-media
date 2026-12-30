@@ -116,6 +116,18 @@ J={'train-a':A('FIRST TIME ON TOKYO TRAINS?','Don’t do this 🚇',[
  ('🚇','Board at 8 am with a big suitcase','Rush ~7:30–9:30: avoid it'),('🚄','Bring a 160cm+ bag on the Shinkansen','Tokaido line: reserve bag space'),('💴','Skip the booking and hope','No booking: ¥1,000 fee'),
  ('📏','Guess your bag size','Add height + width + depth'),('🔐','Carry bags while sightseeing','Coin lockers at big stations'),('🏨','Drag bags hotel to hotel','Send them ahead (takkyubin)')],
  'Checked Dec 2026 (JR Central, JR West) · rules can change · check official sites',c1='#1E3A8A',bg='#EFF6FF',sh='#BFDBFE'),
+ 'shinkansen-a':A('FIRST TIME IN TOKYO? PART 13','Don’t overpay for the bullet train 🚄',[
+ ('🎫','Buy a JR Pass for 1 round trip','Tokyo⇄Kyoto ~¥28,000 vs pass ~¥50,000'),('🗻','Sit anywhere for Mt. Fuji','To Kyoto: seat E (right side)'),('⏱️','Expect Fuji the whole ride','~40–45 min in, clear days only'),
+ ('🚄','Take the slowest train','Nozomi: Kyoto in ~2h15m'),('💳','Ride Nozomi on a JR Pass free','Needs an extra Nozomi ticket'),('📅','Skip booking in peak weeks','Some weeks: all Nozomi seats reserved')],
+ 'Checked Dec 2026 (JR Central, JR West) · fares change by season · check before you go',c1='#0369A1',bg='#F0F9FF',sh='#BAE6FD'),
+ 'cash-a':A('FIRST TIME IN TOKYO? PART 14','Don’t count on cards everywhere 💴',[
+ ('🍜','Expect cards at small eateries','Many small spots are cash only'),('🏧','Try any bank ATM','Use 7-Eleven or Japan Post ATMs'),('⛩️','Pay temple fees by card','Keep ¥100 & ¥500 coins'),
+ ('💱','Accept the ATM conversion','Decline it, pay in yen'),('💸','Leave a tip','No tipping in Japan'),('👛','Carry no cash at all','Keep ¥5,000–10,000 on you')],
+ 'Checked Dec 2026 (Seven Bank, Japan Post) · card acceptance varies by shop',c1='#A16207',bg='#FEFCE8',sh='#FEF08A'),
+ 'shinjuku-a':A('FIRST TIME IN TOKYO? PART 15','Don’t get lost in Shinjuku 🚉',[
+ ('🌃','Exit anywhere for Kabukicho','East / Central East Exit'),('🏙️','Go east for the free view','West Exit: Metropolitan Gov. Bldg'),('🚌','Look for buses on the street','Busta Shinjuku: South side'),
+ ('🌳','Go west for Shinjuku Gyoen','New South Exit: ~10 min walk'),('🔼','Search one floor for exits','East/West below, South above'),('🟨','Panic in the crowd','Follow the yellow exit signs')],
+ 'Checked Dec 2026 (official station guides) · 3 million+ people use it daily',c1='#7E22CE',bg='#FAF5FF',sh='#E9D5FF'),
  'konbini-c':C('3 things konbini<br>staff ask you 🏪',[
  ('🍱','“Atatamemasu ka?”','Heat it up? → Hai, onegaishimasu'),('🛍️','“Fukuro irimasu ka?”','Need a bag? → Daijoubu desu (no)'),('🥢','“Ohashi otsuke shimasu ka?”','Chopsticks? → Hai (yes)')],
  'Bags cost a few yen since 2020 · checked Nov 2026 · varies by store')}

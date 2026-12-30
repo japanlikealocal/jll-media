@@ -60,6 +60,9 @@ JOBS=[('compare-japan-uk','Visiting Japan<br>from the UK? 🇬🇧','reels/2026-
       ('ig-airport-a','First time in Tokyo? Part 10<br>Airport to the city ✈️','reels/2026-12-30-airport-a-reel.mp4','💬 Comment JAPAN for my free guide'),
       ('ig-day-a','First time in Tokyo? Part 11<br>Easy day trips 🗻','reels/2026-12-31-day-a-reel.mp4','💬 Comment JAPAN for my free guide'),
       ('ig-bags-a','First time in Tokyo? Part 12<br>Luggage made easy 🧳','reels/2027-01-01-bags-a-reel.mp4','💬 Comment JAPAN for my free guide'),
+      ('ig-shinkansen-a','First time in Tokyo? Part 13<br>Bullet train tips 🚄','reels/2027-01-02-shinkansen-a-reel.mp4','💬 Comment JAPAN for my free guide'),
+      ('ig-cash-a','First time in Tokyo? Part 14<br>Cash & cards 💴','reels/2027-01-03-cash-a-reel.mp4','💬 Comment JAPAN for my free guide'),
+      ('ig-shinjuku-a','First time in Tokyo? Part 15<br>Shinjuku Station exits 🚉','reels/2027-01-04-shinjuku-a-reel.mp4','💬 Comment JAPAN for my free guide'),
       ('ig-mixup-a','First time in Tokyo? Part 6<br>Don’t mix these up 🤔','reels/2026-12-26-mixup-a-reel.mp4','🎁 Free Japan guide · link in bio')]
 if sys.argv[1:]: JOBS=[j for j in JOBS if j[0] in sys.argv[1:]]  # build only the named images
 CSS=f'''@font-face{{font-family:I;src:url({F}/Inter-ExtraBold.ttf);font-weight:800}}
